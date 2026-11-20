@@ -1,0 +1,13 @@
+theme = TokyoNight Moon
+
+font-family = "CaskaydiaCove Nerd Font Mono"
+font-size = 11
+
+background-opacity = 0.8
+background-blur = true
+
+desktop-notifications = true
+
+cursor-style = block
+shell-integration = detect
+shell-integration-features = no-cursor
